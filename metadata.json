@@ -1,0 +1,5 @@
+{
+  "name": "NotebookAI - Intelligent Document Workspace",
+  "description": "A professional AI-powered notebook interface for uploading documents and querying them with natural language. Built with React, Tailwind CSS, and Lucide icons.",
+  "requestFramePermissions": []
+}
